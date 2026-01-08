@@ -1,0 +1,27 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f4f4;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: blue;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+
+  transition-property: width, background-color;
+  transition-duration: 1s;
+  transition-timing-function: ease-in-out;
+}
+
+.box:hover {
+  width: 250px;
+  background-color: red;
+}

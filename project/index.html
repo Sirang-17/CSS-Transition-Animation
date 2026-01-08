@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Timing Functions Demo</title>
+
+<style>
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  color: white;
+}
+
+/* container */
+.wrapper {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* track */
+.track {
+  background: #111827;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* label */
+.label {
+  position: absolute;
+  left: 10px;
+  top: 8px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* moving box */
+.box {
+  width: 40px;
+  height: 40px;
+  background: #facc15;
+  border-radius: 6px;
+  position: relative;
+  left: 0;
+}
+
+/* animation base */
+.animate .box {
+  animation-duration: 2.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-name: move;
+}
+
+/* timing functions */
+.ease .box {
+  animation-timing-function: ease;
+}
+
+.ease-in .box {
+  animation-timing-function: ease-in;
+}
+
+.ease-out .box {
+  animation-timing-function: ease-out;
+}
+
+.ease-in-out .box {
+  animation-timing-function: ease-in-out;
+}
+
+.linear .box {
+  animation-timing-function: linear;
+}
+
+.steps .box {
+  animation-timing-function: steps(5);
+}
+
+/* keyframes */
+@keyframes move {
+  from { transform: translateX(0); }
+  to   { transform: translateX(600px); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="track animate ease">
+    <div class="label">ease</div>
+    <div class="box"></div>
+  </div>
+
+  <div class="track animate ease-in">
+    <div class="label">ease-in</div>
+    <div class="box"></div>
+  </div>
+
+  <div class="track animate ease-out">
+    <div class="label">ease-out</div>
+    <div class="box"></div>
+  </div>
+
+  <div class="track animate ease-in-out">
+    <div class="label">ease-in-out</div>
+    <div class="box"></div>
+  </div>
+
+  <div class="track animate linear">
+    <div class="label">linear</div>
+    <div class="box"></div>
+  </div>
+
+  <div class="track animate steps">
+    <div class="label">steps()</div>
+    <div class="box"></div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Transition Timing Functions  Car Demo</title>
+
+<style>
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  color: white;
+}
+
+/* wrapper */
+.wrapper {
+  max-width: 750px;
+  margin: auto;
+}
+
+/* track */
+.track {
+  background: #111827;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* label */
+.label {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* car */
+.car {
+  font-size: 32px;
+  display: inline-block;
+  transform: translateX(0);
+}
+
+/* base transition */
+.track .car {
+  transition-property: transform;
+  transition-duration: 3s;
+}
+
+/* hover movement */
+.track:hover .car {
+  transform: translateX(620px);
+}
+
+/* timing functions */
+.ease .car {
+  transition-timing-function: ease;
+}
+
+.ease-in .car {
+  transition-timing-function: ease-in;
+}
+
+.ease-out .car {
+  transition-timing-function: ease-out;
+}
+
+.ease-in-out .car {
+  transition-timing-function: ease-in-out;
+}
+
+.linear .car {
+  transition-timing-function: linear;
+}
+
+.steps .car {
+  transition-timing-function: steps(6);
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="track ease">
+    <div class="label">ease</div>
+    <div class="car">🚗</div>
+  </div>
+
+  <div class="track ease-in">
+    <div class="label">ease-in</div>
+    <div class="car">🚗</div>
+  </div>
+
+  <div class="track ease-out">
+    <div class="label">ease-out</div>
+    <div class="car">🚗</div>
+  </div>
+
+  <div class="track ease-in-out">
+    <div class="label">ease-in-out</div>
+    <div class="car">🚗</div>
+  </div>
+
+  <div class="track linear">
+    <div class="label">linear</div>
+    <div class="car">🚗</div>
+  </div>
+
+  <div class="track steps">
+    <div class="label">steps()</div>
+    <div class="car">🚗</div>
+  </div>
+
+</div>
+
+</body>
+</html>
